@@ -85,7 +85,7 @@ const container = document.getElementById("workouts");
 workout.forEach((day, dayIndex) => {
 
     const dayCard = document.createElement("div");
-    dayCard.className = "day";
+    dayCard.className = "day closed";
 
     dayCard.innerHTML = `
         <div class="dayHeader">
